@@ -1,0 +1,687 @@
+{
+  "planTypes": [
+    {
+      "id": "budget",
+      "name": "Budget Ryzen",
+      "image": "/cpu/ryzen7.png"
+    },
+    {
+      "id": "premium",
+      "name": "Premium Ryzen 9",
+      "image": "/cpu/ryzen9.png"
+    }
+  ],
+  "locations": [
+    {
+      "id": "germany",
+      "name": "Germany",
+      "flag": "/flags/germany.png",
+      "availablePlanTypes": [
+        "budget"
+      ]
+    },
+    {
+      "id": "singapore",
+      "name": "Singapore",
+      "flag": "/flags/singapore.png",
+      "availablePlanTypes": [
+        "budget",
+        "premium"
+      ]
+    }
+  ],
+  "games": [
+    {
+      "id": "minecraft",
+      "name": "Minecraft",
+      "description": "Build, explore, and survive in the ultimate sandbox game",
+      "icon": "/icons/minecraft-icon.webp",
+      "banner": "/banners/minecraft-banners.webp",
+      "featured": true,
+      "startingAt": "$1.00/mo",
+      "primaryColor": "#4CAF50",
+      "plans": {
+        "budget": [
+          {
+            "id": "minecraft-budget-1",
+            "name": "Minecraft 4GB",
+            "type": "budget",
+            "ram": "4 GB",
+            "cpu": "Unmetered",
+            "storage": "Unmetered SSD",
+            "price": 1,
+            "orderLink": "https://discord.gg/tyRC6QrXZY"
+          },
+          {
+            "id": "minecraft-budget-2",
+            "name": "Minecraft 8GB",
+            "type": "budget",
+            "ram": "8 GB",
+            "cpu": "Unmetered",
+            "storage": "Unmetered SSD",
+            "price": 2,
+            "orderLink": "https://discord.gg/tyRC6QrXZY"
+          },
+          {
+            "id": "minecraft-budget-3",
+            "name": "Minecraft 16GB",
+            "type": "budget",
+            "ram": "16 GB",
+            "cpu": "Unmetered",
+            "storage": "Unmetered SSD",
+            "price": 4,
+            "orderLink": "https://discord.gg/tyRC6QrXZY"
+          },
+          {
+            "id": "minecraft-budget-4",
+            "name": "Minecraft 32GB",
+            "type": "budget",
+            "ram": "32 GB",
+            "cpu": "Unmetered",
+            "storage": "Unmetered SSD",
+            "price": 8,
+            "orderLink": "https://discord.gg/tyRC6QrXZY"
+          }
+        ],
+        "premium": [
+          {
+            "id": "minecraft-premium-1",
+            "name": "Minecraft 4GB",
+            "type": "premium",
+            "ram": "4 GB",
+            "cpu": "Unmetered",
+            "storage": "Unmetered SSD",
+            "price": 1.25,
+            "orderLink": "https://discord.gg/tyRC6QrXZY"
+          },
+          {
+            "id": "minecraft-premium-2",
+            "name": "Minecraft 8GB",
+            "type": "premium",
+            "ram": "8 GB",
+            "cpu": "Unmetered",
+            "storage": "Unmetered SSD",
+            "price": 2.5,
+            "orderLink": "https://discord.gg/tyRC6QrXZY"
+          },
+          {
+            "id": "minecraft-premium-3",
+            "name": "Minecraft 16GB",
+            "type": "premium",
+            "ram": "16 GB",
+            "cpu": "Unmetered",
+            "storage": "Unmetered SSD",
+            "price": 5,
+            "orderLink": "https://discord.gg/tyRC6QrXZY"
+          },
+          {
+            "id": "minecraft-premium-4",
+            "name": "Minecraft 32GB",
+            "type": "premium",
+            "ram": "32 GB",
+            "cpu": "Unmetered",
+            "storage": "Unmetered SSD",
+            "price": 10,
+            "orderLink": "https://discord.gg/tyRC6QrXZY"
+          }
+        ]
+      }
+    },
+    {
+      "id": "gmod",
+      "name": "Garry's Mod",
+      "description": "Create and play in endless user-generated content",
+      "icon": "/icons/gmod-icon.webp",
+      "banner": "/banners/gmod-banner.webp",
+      "featured": false,
+      "startingAt": "$1.00/mo",
+      "primaryColor": "#FF6B35",
+      "plans": {
+        "budget": [
+          {
+            "id": "gmod-budget-1",
+            "name": "GMod 4GB",
+            "type": "budget",
+            "ram": "4 GB",
+            "cpu": "Unmetered",
+            "storage": "Unmetered SSD",
+            "price": 1,
+            "orderLink": "https://discord.gg/tyRC6QrXZY"
+          },
+          {
+            "id": "gmod-budget-2",
+            "name": "GMod 8GB",
+            "type": "budget",
+            "ram": "8 GB",
+            "cpu": "Unmetered",
+            "storage": "Unmetered SSD",
+            "price": 2,
+            "orderLink": "https://discord.gg/tyRC6QrXZY"
+          },
+          {
+            "id": "gmod-budget-3",
+            "name": "GMod 16GB",
+            "type": "budget",
+            "ram": "16 GB",
+            "cpu": "Unmetered",
+            "storage": "Unmetered SSD",
+            "price": 4,
+            "orderLink": "https://discord.gg/tyRC6QrXZY"
+          },
+          {
+            "id": "gmod-budget-4",
+            "name": "GMod 32GB",
+            "type": "budget",
+            "ram": "32 GB",
+            "cpu": "Unmetered",
+            "storage": "Unmetered SSD",
+            "price": 8,
+            "orderLink": "https://discord.gg/tyRC6QrXZY"
+          }
+        ],
+        "premium": [
+          {
+            "id": "gmod-premium-1",
+            "name": "GMod 4GB",
+            "type": "premium",
+            "ram": "4 GB",
+            "cpu": "Unmetered",
+            "storage": "Unmetered SSD",
+            "price": 1.25,
+            "orderLink": "https://discord.gg/tyRC6QrXZY"
+          },
+          {
+            "id": "gmod-premium-2",
+            "name": "GMod 8GB",
+            "type": "premium",
+            "ram": "8 GB",
+            "cpu": "Unmetered",
+            "storage": "Unmetered SSD",
+            "price": 2.5,
+            "orderLink": "https://discord.gg/tyRC6QrXZY"
+          },
+          {
+            "id": "gmod-premium-3",
+            "name": "GMod 16GB",
+            "type": "premium",
+            "ram": "16 GB",
+            "cpu": "Unmetered",
+            "storage": "Unmetered SSD",
+            "price": 5,
+            "orderLink": "https://discord.gg/tyRC6QrXZY"
+          },
+          {
+            "id": "gmod-premium-4",
+            "name": "GMod 32GB",
+            "type": "premium",
+            "ram": "32 GB",
+            "cpu": "Unmetered",
+            "storage": "Unmetered SSD",
+            "price": 10,
+            "orderLink": "https://discord.gg/tyRC6QrXZY"
+          }
+        ]
+      }
+    },
+    {
+      "id": "csgo",
+      "name": "CS:GO",
+      "description": "Competitive tactical first-person shooter",
+      "icon": "/icons/cs2-icon.webp",
+      "banner": "/banners/cs2-banner.webp",
+      "featured": true,
+      "startingAt": "$1.00/mo",
+      "primaryColor": "#F39C12",
+      "plans": {
+        "budget": [
+          {
+            "id": "csgo-budget-1",
+            "name": "CS:GO 4GB",
+            "type": "budget",
+            "ram": "4 GB",
+            "cpu": "Unmetered",
+            "storage": "Unmetered SSD",
+            "price": 1,
+            "orderLink": "https://discord.gg/tyRC6QrXZY"
+          },
+          {
+            "id": "csgo-budget-2",
+            "name": "CS:GO 8GB",
+            "type": "budget",
+            "ram": "8 GB",
+            "cpu": "Unmetered",
+            "storage": "Unmetered SSD",
+            "price": 2,
+            "orderLink": "https://discord.gg/tyRC6QrXZY"
+          },
+          {
+            "id": "csgo-budget-3",
+            "name": "CS:GO 16GB",
+            "type": "budget",
+            "ram": "16 GB",
+            "cpu": "Unmetered",
+            "storage": "Unmetered SSD",
+            "price": 4,
+            "orderLink": "https://discord.gg/tyRC6QrXZY"
+          },
+          {
+            "id": "csgo-budget-4",
+            "name": "CS:GO 32GB",
+            "type": "budget",
+            "ram": "32 GB",
+            "cpu": "Unmetered",
+            "storage": "Unmetered SSD",
+            "price": 8,
+            "orderLink": "https://discord.gg/tyRC6QrXZY"
+          }
+        ],
+        "premium": [
+          {
+            "id": "csgo-premium-1",
+            "name": "CS:GO 4GB",
+            "type": "premium",
+            "ram": "4 GB",
+            "cpu": "Unmetered",
+            "storage": "Unmetered SSD",
+            "price": 1.25,
+            "orderLink": "https://discord.gg/tyRC6QrXZY"
+          },
+          {
+            "id": "csgo-premium-2",
+            "name": "CS:GO 8GB",
+            "type": "premium",
+            "ram": "8 GB",
+            "cpu": "Unmetered",
+            "storage": "Unmetered SSD",
+            "price": 2.5,
+            "orderLink": "https://discord.gg/tyRC6QrXZY"
+          },
+          {
+            "id": "csgo-premium-3",
+            "name": "CS:GO 16GB",
+            "type": "premium",
+            "ram": "16 GB",
+            "cpu": "Unmetered",
+            "storage": "Unmetered SSD",
+            "price": 5,
+            "orderLink": "https://discord.gg/tyRC6QrXZY"
+          },
+          {
+            "id": "csgo-premium-4",
+            "name": "CS:GO 32GB",
+            "type": "premium",
+            "ram": "32 GB",
+            "cpu": "Unmetered",
+            "storage": "Unmetered SSD",
+            "price": 10,
+            "orderLink": "https://discord.gg/tyRC6QrXZY"
+          }
+        ]
+      }
+    },
+    {
+      "id": "rust",
+      "name": "Rust",
+      "description": "Survive, build, and dominate in this harsh multiplayer world",
+      "icon": "/icons/rust-icon.webp",
+      "banner": "/banners/rust-banner-2.webp",
+      "featured": false,
+      "startingAt": "$1.00/mo",
+      "primaryColor": "#CE422B",
+      "plans": {
+        "budget": [
+          {
+            "id": "rust-budget-1",
+            "name": "Rust 4GB",
+            "type": "budget",
+            "ram": "4 GB",
+            "cpu": "Unmetered",
+            "storage": "Unmetered SSD",
+            "price": 1,
+            "orderLink": "https://discord.gg/tyRC6QrXZY"
+          },
+          {
+            "id": "rust-budget-2",
+            "name": "Rust 8GB",
+            "type": "budget",
+            "ram": "8 GB",
+            "cpu": "Unmetered",
+            "storage": "Unmetered SSD",
+            "price": 2,
+            "orderLink": "https://discord.gg/tyRC6QrXZY"
+          },
+          {
+            "id": "rust-budget-3",
+            "name": "Rust 16GB",
+            "type": "budget",
+            "ram": "16 GB",
+            "cpu": "Unmetered",
+            "storage": "Unmetered SSD",
+            "price": 4,
+            "orderLink": "https://discord.gg/tyRC6QrXZY"
+          },
+          {
+            "id": "rust-budget-4",
+            "name": "Rust 32GB",
+            "type": "budget",
+            "ram": "32 GB",
+            "cpu": "Unmetered",
+            "storage": "Unmetered SSD",
+            "price": 8,
+            "orderLink": "https://discord.gg/tyRC6QrXZY"
+          }
+        ],
+        "premium": [
+          {
+            "id": "rust-premium-1",
+            "name": "Rust 4GB",
+            "type": "premium",
+            "ram": "4 GB",
+            "cpu": "Unmetered",
+            "storage": "Unmetered SSD",
+            "price": 1.25,
+            "orderLink": "https://discord.gg/tyRC6QrXZY"
+          },
+          {
+            "id": "rust-premium-2",
+            "name": "Rust 8GB",
+            "type": "premium",
+            "ram": "8 GB",
+            "cpu": "Unmetered",
+            "storage": "Unmetered SSD",
+            "price": 2.5,
+            "orderLink": "https://discord.gg/tyRC6QrXZY"
+          },
+          {
+            "id": "rust-premium-3",
+            "name": "Rust 16GB",
+            "type": "premium",
+            "ram": "16 GB",
+            "cpu": "Unmetered",
+            "storage": "Unmetered SSD",
+            "price": 5,
+            "orderLink": "https://discord.gg/tyRC6QrXZY"
+          },
+          {
+            "id": "rust-premium-4",
+            "name": "Rust 32GB",
+            "type": "premium",
+            "ram": "32 GB",
+            "cpu": "Unmetered",
+            "storage": "Unmetered SSD",
+            "price": 10,
+            "orderLink": "https://discord.gg/tyRC6QrXZY"
+          }
+        ]
+      }
+    },
+    {
+      "id": "ark",
+      "name": "ARK: Survival Evolved",
+      "description": "Tame dinosaurs and survive in a prehistoric world",
+      "icon": "/icons/ark-icon.webp",
+      "banner": "/banners/ark-banners.webp",
+      "featured": false,
+      "startingAt": "$1.00/mo",
+      "primaryColor": "#8B4513",
+      "plans": {
+        "budget": [
+          {
+            "id": "ark-budget-1",
+            "name": "ARK 4GB",
+            "type": "budget",
+            "ram": "4 GB",
+            "cpu": "Unmetered",
+            "storage": "Unmetered SSD",
+            "price": 1,
+            "orderLink": "https://discord.gg/tyRC6QrXZY"
+          },
+          {
+            "id": "ark-budget-2",
+            "name": "ARK 8GB",
+            "type": "budget",
+            "ram": "8 GB",
+            "cpu": "Unmetered",
+            "storage": "Unmetered SSD",
+            "price": 2,
+            "orderLink": "https://discord.gg/tyRC6QrXZY"
+          },
+          {
+            "id": "ark-budget-3",
+            "name": "ARK 16GB",
+            "type": "budget",
+            "ram": "16 GB",
+            "cpu": "Unmetered",
+            "storage": "Unmetered SSD",
+            "price": 4,
+            "orderLink": "https://discord.gg/tyRC6QrXZY"
+          },
+          {
+            "id": "ark-budget-4",
+            "name": "ARK 32GB",
+            "type": "budget",
+            "ram": "32 GB",
+            "cpu": "Unmetered",
+            "storage": "Unmetered SSD",
+            "price": 8,
+            "orderLink": "https://discord.gg/tyRC6QrXZY"
+          }
+        ],
+        "premium": [
+          {
+            "id": "ark-premium-1",
+            "name": "ARK 4GB",
+            "type": "premium",
+            "ram": "4 GB",
+            "cpu": "Unmetered",
+            "storage": "Unmetered SSD",
+            "price": 1.25,
+            "orderLink": "https://discord.gg/tyRC6QrXZY"
+          },
+          {
+            "id": "ark-premium-2",
+            "name": "ARK 8GB",
+            "type": "premium",
+            "ram": "8 GB",
+            "cpu": "Unmetered",
+            "storage": "Unmetered SSD",
+            "price": 2.5,
+            "orderLink": "https://discord.gg/tyRC6QrXZY"
+          },
+          {
+            "id": "ark-premium-3",
+            "name": "ARK 16GB",
+            "type": "premium",
+            "ram": "16 GB",
+            "cpu": "Unmetered",
+            "storage": "Unmetered SSD",
+            "price": 5,
+            "orderLink": "https://discord.gg/tyRC6QrXZY"
+          },
+          {
+            "id": "ark-premium-4",
+            "name": "ARK 32GB",
+            "type": "premium",
+            "ram": "32 GB",
+            "cpu": "Unmetered",
+            "storage": "Unmetered SSD",
+            "price": 10,
+            "orderLink": "https://discord.gg/tyRC6QrXZY"
+          }
+        ]
+      }
+    },
+    {
+      "id": "valheim",
+      "name": "Valheim",
+      "description": "Explore and survive in a Norse mythology-inspired world",
+      "icon": "/icons/valheim-icon.webp",
+      "banner": "/banners/valheim-banner.webp",
+      "featured": true,
+      "startingAt": "$1.00/mo",
+      "primaryColor": "#4A90E2",
+      "plans": {
+        "budget": [
+          {
+            "id": "valheim-budget-1",
+            "name": "Valheim 4GB",
+            "type": "budget",
+            "ram": "4 GB",
+            "cpu": "Unmetered",
+            "storage": "Unmetered SSD",
+            "price": 1,
+            "orderLink": "https://discord.gg/tyRC6QrXZY"
+          },
+          {
+            "id": "valheim-budget-2",
+            "name": "Valheim 8GB",
+            "type": "budget",
+            "ram": "8 GB",
+            "cpu": "Unmetered",
+            "storage": "Unmetered SSD",
+            "price": 2,
+            "orderLink": "https://discord.gg/tyRC6QrXZY"
+          },
+          {
+            "id": "valheim-budget-3",
+            "name": "Valheim 16GB",
+            "type": "budget",
+            "ram": "16 GB",
+            "cpu": "Unmetered",
+            "storage": "Unmetered SSD",
+            "price": 4,
+            "orderLink": "https://discord.gg/tyRC6QrXZY"
+          },
+          {
+            "id": "valheim-budget-4",
+            "name": "Valheim 32GB",
+            "type": "budget",
+            "ram": "32 GB",
+            "cpu": "Unmetered",
+            "storage": "Unmetered SSD",
+            "price": 8,
+            "orderLink": "https://discord.gg/tyRC6QrXZY"
+          }
+        ],
+        "premium": [
+          {
+            "id": "valheim-premium-1",
+            "name": "Valheim 4GB",
+            "type": "premium",
+            "ram": "4 GB",
+            "cpu": "Unmetered",
+            "storage": "Unmetered SSD",
+            "price": 1.25,
+            "orderLink": "https://discord.gg/tyRC6QrXZY"
+          },
+          {
+            "id": "valheim-premium-2",
+            "name": "Valheim 8GB",
+            "type": "premium",
+            "ram": "8 GB",
+            "cpu": "Unmetered",
+            "storage": "Unmetered SSD",
+            "price": 2.5,
+            "orderLink": "https://discord.gg/tyRC6QrXZY"
+          },
+          {
+            "id": "valheim-premium-3",
+            "name": "Valheim 16GB",
+            "type": "premium",
+            "ram": "16 GB",
+            "cpu": "Unmetered",
+            "storage": "Unmetered SSD",
+            "price": 5,
+            "orderLink": "https://discord.gg/tyRC6QrXZY"
+          },
+          {
+            "id": "valheim-premium-4",
+            "name": "Valheim 32GB",
+            "type": "premium",
+            "ram": "32 GB",
+            "cpu": "Unmetered",
+            "storage": "Unmetered SSD",
+            "price": 10,
+            "orderLink": "https://discord.gg/tyRC6QrXZY"
+          }
+        ]
+      }
+    },
+    {
+      "id": "discord-nodejs",
+      "name": "Discord (NodeJS)",
+      "description": "Host your Discord bot with reliable NodeJS hosting",
+      "icon": "/icons/nodejs.png",
+      "banner": "/banners/node.webp",
+      "featured": true,
+      "startingAt": "$0.23/mo",
+      "primaryColor": "#339933",
+      "plans": {
+        "budget": [
+          {
+            "id": "discord-budget-1",
+            "name": "Discord 1GB",
+            "type": "budget",
+            "ram": "1 GB",
+            "cpu": "Unmetered",
+            "storage": "Unmetered SSD",
+            "price": 0.23,
+            "orderLink": "https://discord.gg/tyRC6QrXZY"
+          },
+          {
+            "id": "discord-budget-2",
+            "name": "Discord 2GB",
+            "type": "budget",
+            "ram": "2 GB",
+            "cpu": "Unmetered",
+            "storage": "Unmetered SSD",
+            "price": 0.45,
+            "orderLink": "https://discord.gg/tyRC6QrXZY"
+          },
+          {
+            "id": "discord-budget-3",
+            "name": "Discord 3GB",
+            "type": "budget",
+            "ram": "3 GB",
+            "cpu": "Unmetered",
+            "storage": "Unmetered SSD",
+            "price": 0.68,
+            "orderLink": "https://discord.gg/tyRC6QrXZY"
+          }
+        ],
+        "premium": [
+          {
+            "id": "discord-premium-1",
+            "name": "Discord 1GB",
+            "type": "premium",
+            "ram": "1 GB",
+            "cpu": "Unmetered",
+            "storage": "Unmetered SSD",
+            "price": 0.28,
+            "orderLink": "https://discord.gg/tyRC6QrXZY"
+          },
+          {
+            "id": "discord-premium-2",
+            "name": "Discord 2GB",
+            "type": "premium",
+            "ram": "2 GB",
+            "cpu": "Unmetered",
+            "storage": "Unmetered SSD",
+            "price": 0.55,
+            "orderLink": "https://discord.gg/tyRC6QrXZY"
+          },
+          {
+            "id": "discord-premium-3",
+            "name": "Discord 3GB",
+            "type": "premium",
+            "ram": "3 GB",
+            "cpu": "Unmetered",
+            "storage": "Unmetered SSD",
+            "price": 0.83,
+            "orderLink": "https://discord.gg/tyRC6QrXZY"
+          }
+        ]
+      }
+    }
+  ]
+}
